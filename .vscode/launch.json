@@ -1,0 +1,10 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {"name": "Train baseline", "type": "debugpy", "request": "launch", "module": "src.train", "args": ["--model", "baseline"]},
+    {"name": "Train augmented", "type": "debugpy", "request": "launch", "module": "src.train", "args": ["--model", "augmented"]},
+    {"name": "Train transfer", "type": "debugpy", "request": "launch", "module": "src.train", "args": ["--model", "transfer"]},
+    {"name": "Train custom", "type": "debugpy", "request": "launch", "module": "src.train", "args": ["--model", "custom", "--act", "swish", "--augment"]},
+    {"name": "Evaluate (summary table)", "type": "debugpy", "request": "launch", "module": "src.evaluate"}
+  ]
+}
