@@ -1,0 +1,36 @@
+{
+  "accuracy": 0.6139593201448872,
+  "macro_f1": 0.5590428836404285,
+  "top5": 0.9811925327389245,
+  "per_class_f1": {
+    "angry": 0.5212464589235127,
+    "disgust": 0.3314285714285714,
+    "fear": 0.38461538461538464,
+    "happy": 0.8439759036144578,
+    "sad": 0.49072512647554806,
+    "surprise": 0.7411696583671106,
+    "neutral": 0.6001390820584145
+  },
+  "run": "custom_hardswish_ce_aug_s42",
+  "params": 488742,
+  "size_mb": 1.95,
+  "latency_ms_bs1": 49.75998919999256,
+  "latency_ms_bs64": 1.144535290625015,
+  "epochs_run": 15,
+  "args": {
+    "model": "custom",
+    "act": "hardswish",
+    "loss": "ce",
+    "no_res_se": false,
+    "augment": true,
+    "epochs": 15,
+    "ft_epochs": 8,
+    "batch_size": 64,
+    "lr": 0.001,
+    "seed": 42,
+    "data_path": "/kaggle/input/fer2013",
+    "data_format": "folders",
+    "out_dir": "results",
+    "tag": ""
+  }
+}

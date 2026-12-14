@@ -1,0 +1,36 @@
+{
+  "accuracy": 0.6139593201448872,
+  "macro_f1": 0.5536599834501151,
+  "top5": 0.9849540261911396,
+  "per_class_f1": {
+    "angry": 0.5300813008130081,
+    "disgust": 0.36097560975609755,
+    "fear": 0.3691148775894539,
+    "happy": 0.8393405979323834,
+    "sad": 0.43694327238631037,
+    "surprise": 0.7493082457111234,
+    "neutral": 0.5898559799624296
+  },
+  "run": "custom_relu_focal_aug_s42",
+  "params": 488742,
+  "size_mb": 1.95,
+  "latency_ms_bs1": 45.0757536000007,
+  "latency_ms_bs64": 0.7035980156246069,
+  "epochs_run": 15,
+  "args": {
+    "model": "custom",
+    "act": "relu",
+    "loss": "focal",
+    "no_res_se": false,
+    "augment": true,
+    "epochs": 15,
+    "ft_epochs": 8,
+    "batch_size": 64,
+    "lr": 0.001,
+    "seed": 42,
+    "data_path": "/kaggle/input/fer2013",
+    "data_format": "folders",
+    "out_dir": "results",
+    "tag": ""
+  }
+}
